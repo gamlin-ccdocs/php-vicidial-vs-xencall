@@ -1,0 +1,30 @@
+{
+    "name": "vicistack/vicidial-vs-xencall",
+    "description": "VICIdial vs XenCall: Which Dialer Is Right for Your Call Center?",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "xencall"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-vs-xencall/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialVsXencall\\": "src/"
+        }
+    }
+}
